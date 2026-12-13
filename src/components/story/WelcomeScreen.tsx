@@ -63,7 +63,7 @@ export function WelcomeScreen({ stories, onCreateNew, onOpenStory, onDeleteStory
                 }}
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <span className="text-4xl">{demoTheme?.emoji || '📖'}</span>
+                  <span className="text-4xl">{demo.stations[0]?.element?.emoji || demoTheme?.emoji || '📖'}</span>
                   <div className="flex-1">
                     <h3 className="text-lg font-bold text-foreground mb-1">{demo.name}</h3>
                     <p className="text-sm text-muted-foreground">
@@ -75,7 +75,7 @@ export function WelcomeScreen({ stories, onCreateNew, onOpenStory, onDeleteStory
                   <Button
                     variant="outline"
                     onClick={() => onReadDemo(demo)}
-                    className="flex-1 min-w-[130px]"
+                    className="flex-[1_1_130px]"
                     size="sm"
                   >
                     <BookOpen className="w-4 h-4 mr-2" />
@@ -83,7 +83,7 @@ export function WelcomeScreen({ stories, onCreateNew, onOpenStory, onDeleteStory
                   </Button>
                   <Button
                     onClick={() => onCopyDemo(demo)}
-                    className="flex-1 min-w-[130px] bg-secondary hover:bg-secondary/80"
+                    className="flex-[1_1_190px] bg-secondary hover:bg-secondary/80"
                     size="sm"
                   >
                     <Sparkles className="w-4 h-4 mr-2" />
